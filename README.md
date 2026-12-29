@@ -11,10 +11,11 @@ This is a preview, not the live company website. Phone links, email links and th
 3. `air-conditioning.html`: Air Conditioning
 4. `indoor-air.html`: Indoor Air Quality
 5. `commercial.html`: Commercial
-6. `about.html`: About
-7. `questions.html`: FAQ
-8. `contact.html`: Contact
-9. `needed.html`: Preview checklist
+6. `financing.html`: Financing
+7. `about.html`: About
+8. `questions.html`: FAQ
+9. `contact.html`: Contact
+10. `needed.html`: Preview checklist
 
 ## How it is built
 
