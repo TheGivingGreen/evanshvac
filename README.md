@@ -14,6 +14,7 @@ This is a preview, not the live company website. Phone links, email links and th
 6. `about.html`: About
 7. `questions.html`: FAQ
 8. `contact.html`: Contact
+9. `needed.html`: Preview checklist
 
 ## How it is built
 

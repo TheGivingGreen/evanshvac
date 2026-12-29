@@ -11,6 +11,9 @@ const menu=o=>{nav.classList.toggle('open',o);mb.setAttribute('aria-expanded',o)
 mb.onclick=()=>menu(!nav.classList.contains('open'));
 D.addEventListener('keydown',e=>{if(e.key==='Escape'&&nav.classList.contains('open')){menu(false);mb.focus()}});
 D.addEventListener('click',e=>{if(nav.classList.contains('open')&&!e.target.closest('header'))menu(false)});
+// preview only: tag every photo that still has to be supplied
+const nb=D.querySelector('.nb'),tags=o=>{D.documentElement.classList.toggle('needs',o);nb.setAttribute('aria-pressed',o);nb.textContent=o?'Hide photos needed':'Show photos needed';try{sessionStorage.needs=o?1:''}catch{}};
+if(nb){nb.onclick=()=>tags(!D.documentElement.classList.contains('needs'));try{if(sessionStorage.needs)tags(true)}catch{}}
 // images settle into place once, when they first come into view
 if(!calm&&'IntersectionObserver' in window){const io=new IntersectionObserver(E=>E.forEach(x=>{if(x.isIntersecting){x.target.classList.add('in');io.unobserve(x.target)}}),{rootMargin:'0px 0px -8% 0px'});
 $$('.pic').forEach(p=>{if(!p.matches('.hero .pic,.h-air .pic,.h-about .pic,.h-con .pic,.h-faq .pic,.unit .pic'))p.classList.add('r');io.observe(p)});$$('.house').forEach(h=>io.observe(h))}
